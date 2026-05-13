@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter-semiBold';
+  src: url('/fonts/Inter-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter-bold';
+  src: url('/fonts/Inter-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'exo2';
+  src: url('/fonts/exo2-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'exo2-semiBold';
+  src: url('/fonts/exo2-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'exo2-bold';
+  src: url('/fonts/exo2-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@theme {
+  /* colors */
+
+  --color-primary: #c6005c;
+  --color-primary-oklch: oklch(52.5% 0.223 3.958);
+  --color-secondary: #007595;
+  --color-secondary-oklch: oklch(52% 0.105 223.128);
+  --color-tertiary: #111111;
+  --color-tertiary-oklch: oklch(17.76% 0 0);
+  --colorlight: #f2f2f2;
+  --colorlight-oklch: oklch(0.9612 0 0);
+
+  /* gradientes */
+--bg-linear-to-t: linear-gradient(
+    to top,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+
+
+  /* typography */
+  --text-primaryfont-family: inter, sans-serif;
+  --text-primaryfont-weight: 400;
+  --text-primaryfont-size: 18px;
+  --text-primaryfont-line-height: 1.5;
+  --text-secondaryfont-family: exo2, sans-serif;
+  --text-secondaryfont-weight: 400;
+
+  --text-sm: 14px;
+  --text-sm-line-height: 20px;
+  --text-base: 16px;
+  --text-base-line-height: 24px;
+  --text-lg: 18px;
+  --text-lg-line-height: 28px;
+  --tracking-normal: 0;
+  --tracking-wide: 0.05em;
+
+  /* Spacing */
+  --spacing-hero-lg: 110px 40px;
+  --spacing-hero-md: 80px 40px;
+  --spacing-hero-sm: 60px 15px;
+  --spacing-section: 80px 40px;
+  --spacing-section-md: 60px 40px;
+  --spacing-section-sm: 40px 15px;
+  --spacing-card: 20px;
+
+  /* Borders */
+  --border-radius: 8px;
+  --border-width: 1px;
+
+  /* links */
+  --text-link-color: var(--color-primary);
+  --text-link-hover-color: var(--color-secondary);
+  --text-link-active-color: var(--color-secondary);
+  --text-link-decoration: none;
+  --text-link-hover-decoration: underline;
+
+  
+}
